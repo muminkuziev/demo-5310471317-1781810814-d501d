@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IslamTimeWorld</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #07111f;
+      color: white;
+    }
+    header {
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b1628;
+      position: sticky;
+      top: 0;
+    }
+    .logo { font-size: 22px; font-weight: 800; color: #f5c85c; }
+    .btn {
+      background: #f5c85c;
+      color: #07111f;
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .hero {
+      min-height: 85vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 50px 20px;
+      background: radial-gradient(circle at top, #17345c, #07111f 65%);
+    }
+    .card {
+      max-width: 760px;
+      padding: 34px;
+      border: 1px solid rgba(245,200,92,.25);
+      border-radius: 24px;
+      background: rgba(255,255,255,.06);
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+    h1 { font-size: 46px; margin: 0 0 16px; }
+    p { font-size: 18px; color: #cbd5e1; line-height: 1.6; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .feature {
+      padding: 18px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.08);
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+      background: #050b14;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🕌 IslamTimeWorld</div>
+    <a class="btn" href="https://t.me/IslamTimeWorldBot">Botni ochish</a>
+  </header>
+
+  <section class="hero">
+    <div class="card">
+      <h1>Namoz vaqtlari, Qibla va Qur'on — bitta botda</h1>
+      <p>
+        IslamTimeWorld — musulmonlar uchun global Telegram bot.
+        Namoz vaqtlari, Qibla, Qur'on, hadislar, duolar, zikrlar,
+        Hijriy taqvim va yaqin masjidlarni topish imkoniyati.
+      </p>
+
+      <div class="features">
+        <div class="feature">🕋 Qibla yo'nalishi</div>
+        <div class="feature">🕌 Namoz vaqtlari</div>
+        <div class="feature">📖 Qur'on</div>
+        <div class="feature">📚 Hadislar</div>
+        <div class="feature">🤲 Duolar</div>
+        <div class="feature">📍 Yaqin masjidlar</div>
+      </div>
+
+      <p style="margin-top:30px;">
+        <a class="btn" href="https://t.me/IslamTimeWorldBot">Bismillah, botni ochish</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 IslamTimeWorld. Reklamasiz, foydali va global islomiy xizmat.
+  </footer>
+</body>
+</html>
